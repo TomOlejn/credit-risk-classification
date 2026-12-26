@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Data & generated outputs (remove lines if you want them on GitHub)
+data/
+*.csv
+*.joblib
+
+# Environments / IDE
+.venv/
+.vscode/
